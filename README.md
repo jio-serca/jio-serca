@@ -19,4 +19,4 @@ Here are some ideas to get you started:
 - 💬 Ask me about Anything
 - 📫 How to reach me: officialsergiosoares@gmail.com & +67076215982
 
-![Giphy](https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3enVjZnp0eXd6dWpjZGttYnMzYXQ0YmJ4eDlyOXJtMW5nZm4zZWMyayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l3d9G6jfIz5K5X61fm/giphy.gif)
+![Giphy](https://media.giphy.com/media/l3d9G6jfIz5K5X61fm/200.gif)
