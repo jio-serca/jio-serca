@@ -1,5 +1,7 @@
 ## Hi there, I'm Sergio Soares 👋
 
+![Header](img/github-header.png)
+
 <!--
 **jio-serca/jio-serca** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
