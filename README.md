@@ -1,4 +1,4 @@
-## Hi there 👋
+## Hi there, I'm Sergio Soares 👋
 
 <!--
 **jio-serca/jio-serca** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
@@ -13,4 +13,10 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
--->
+--> - 🔭 I’m currently working on Narsermarin Unipessoal L.da
+
+- 🌱 I’m currently learning Vibe Coding
+- 💬 Ask me about Anything
+- 📫 How to reach me: officialsergiosoares@gmail.com & +67076215982
+
+![Giphy](https://media.giphy.com/media/v1.Y2lkPWVjZjA1ZTQ3enVjZnp0eXd6dWpjZGttYnMzYXQ0YmJ4eDlyOXJtMW5nZm4zZWMyayZlcD12MV9naWZzX3NlYXJjaCZjdD1n/l3d9G6jfIz5K5X61fm/giphy.gif)
