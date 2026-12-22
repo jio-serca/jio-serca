@@ -32,8 +32,6 @@ Here are some ideas to get you started:
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@jio-serca)
 [![Website](https://img.shields.io/badge/Website-4B32C3?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.jioserca.site)
 
-🌱 I’m currently learning Vibe Coding
-
 ### 🛠️ Tech Stack
 
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
