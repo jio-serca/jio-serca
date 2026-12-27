@@ -32,6 +32,14 @@ Here are some ideas to get you started:
 [![YouTube](https://img.shields.io/badge/YouTube-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/@jio-serca)
 [![Website](https://img.shields.io/badge/Website-4B32C3?style=for-the-badge&logo=googlechrome&logoColor=white)](https://www.jioserca.site)
 
+### 🚀 Projects
+
+| Project | Description | Built with | Demo |
+| --- | --- | --- | --- |
+| **Kulinaria** | Culinary marketplace for small businesses in Dili, with a website, admin panel and API, and an Android app for customers, restaurants and couriers | Laravel, MySQL, Flutter | [narserkulinaria.com](https://narserkulinaria.com) |
+| **POS-Narser** | Offline point-of-sale and store management app for grocery shops in Timor-Leste, available in Tetum and Indonesian | Flutter, Android | [Video on YouTube](https://www.youtube.com/watch?v=KB3xWfPatpE) |
+| **Campaign Website, Dra. Armanda Berta** | Full-stack campaign website with public pages, an admin panel and a polling-station observer portal with quick count | Next.js, MySQL, Prisma | [armandaberta.tl](https://armandaberta.tl) |
+
 ### 🛠️ Tech Stack
 
 [![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)](https://developer.mozilla.org/en-US/docs/Web/HTML)
