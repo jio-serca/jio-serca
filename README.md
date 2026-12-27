@@ -15,14 +15,16 @@ Here are some ideas to get you started:
 - 📫 How to reach me: ...
 - 😄 Pronouns: ...
 - ⚡ Fun fact: ...
---> - 🔭 I’m currently working on Narsermarin Unipessoal L.da
+-->
 
+- 🔭 I’m currently working on Narsermarin Unipessoal L.da
 - 🌱 I’m currently learning Vibe Coding
 - 💬 Ask me about Anything
 - 📫 How to reach me:
 
 ### 🌐 Connect with me
 
+[![LinkedIn](img/linkedin-badge.svg)](https://www.linkedin.com/in/sergio-soares-990114459)
 [![WhatsApp](https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white)](https://wa.me/67076215982)
 [![Telegram](https://img.shields.io/badge/Telegram-26A5E4?style=for-the-badge&logo=telegram&logoColor=white)](https://t.me/+6282227409682)
 [![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/sergio.soares18)
